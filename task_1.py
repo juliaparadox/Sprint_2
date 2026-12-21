@@ -29,7 +29,7 @@ class ExtendedCase(Case):
         super().__init__(test_case_id, name, step_description, expected_result)
 
     def print_test_case_info(self):
-        print(self.test_case_id, self.name, self.step_description, self.expected_result)
+        super().print_test_case_info()
         print(f"\nПредусловие: {self.precondition}" f"\nОкружение: {self.environment}")
 
 
